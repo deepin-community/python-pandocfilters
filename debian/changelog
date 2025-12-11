@@ -1,3 +1,28 @@
+python-pandocfilters (1.5.1-1) unstable; urgency=medium
+
+  * new upstream version
+
+ -- Sebastian Humenda <shumenda@gmx.de>  Mon, 18 Mar 2024 14:32:27 +0100
+
+python-pandocfilters (1.5.0-1) unstable; urgency=medium
+
+  [ Sebastian Humenda ]
+  * New upstream version
+  * Update standards-version (no changes required)
+  * Debian'ise examples/: fix file permissions, fix interpreter line
+  * Remove python2 left-overs
+
+  [ Debian Janitor ]
+  * Bump debhelper from old 12 to 13.
+  * Update standards version to 4.5.1, no changes needed.
+  * Remove constraints unnecessary since buster:
+    + python3-pandocfilters: Drop versioned constraint on pandoc in Recommends.
+  * Update standards version to 4.6.1, no changes needed.
+  * Remove constraints unnecessary since buster (oldstable):
+    + Build-Depends: Drop versioned constraint on python3-all.
+
+ -- Sebastian Humenda <shumenda@gmx.de>  Tue, 23 Nov 2021 20:37:18 +0200
+
 python-pandocfilters (1.4.3-1) unstable; urgency=medium
 
   * New upstream version
